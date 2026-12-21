@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="99" height="36" viewBox="0 0 99 36" role="img">
+  <title>English</title>
+  <rect x="0.5" y="0.5" rx="9" width="98" height="35" fill="#EDF6F4" stroke="#B9D9D3"/>
+  <g stroke="#15685E" stroke-width="1.6" stroke-linecap="round" fill="none"><path d="M10 11h13M16.5 8v3m4 0c-1.2 6.4-5.3 10-10 12m2.4-8.7c1 2.9 4.2 6 7.2 7M20 28l5.1-13.4L30.4 28M22 24h6"/></g>
+  <text x="39" y="23.1" font-family="Arial, Helvetica, Microsoft YaHei, sans-serif" font-size="13.8" font-weight="600" fill="#19384A">English</text>
+</svg>
